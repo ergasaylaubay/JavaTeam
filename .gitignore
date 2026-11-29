@@ -1,7 +1,9 @@
 target/
 .idea/
 *.iml
-data/
+data/*
+!data/.gitkeep
+!data/*.csv
 exports/
 *.db
 *.db-shm
